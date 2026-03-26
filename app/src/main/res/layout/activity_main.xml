@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <EditText
+        android:id="@+id/edit1"
+        android:layout_marginBottom="10dp"
+        android:hint="정수 입력"
+        android:inputType="numberDecimal"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content" />
+    <EditText
+        android:id="@+id/edit2"
+        android:layout_marginBottom="10dp"
+        android:hint="정수 입력"
+        android:inputType="numberDecimal"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content" />
+    <Button
+        android:id="@+id/btn_plus"
+        android:layout_marginBottom="@dimen/medium_margin"
+        android:text="더하기"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <Button
+        android:id="@+id/btn_minus"
+        android:layout_marginBottom="@dimen/medium_margin"
+        android:text="빼기"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <Button
+        android:id="@+id/btn_multiply"
+        android:layout_marginBottom="@dimen/medium_margin"
+        android:text="곱하기"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <Button
+        android:id="@+id/btn_divide"
+        android:layout_marginBottom="@dimen/medium_margin"
+        android:text="나누기"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <Button
+        android:id="@+id/btn_mod"
+        android:layout_marginBottom="@dimen/medium_margin"
+        android:text="나머지"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="bottom"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/text_result"
+            android:text="계산결과:"
+            android:textColor="#ff0000"
+            android:textSize="20sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>
